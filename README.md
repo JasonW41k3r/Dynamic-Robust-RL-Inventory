@@ -7,8 +7,6 @@ This repository contains the official implementation for the paper:
 
 - `src/`: Core implementation of the environment and the Dynamic Robust VI algorithm.
 - `experiments/`: Scripts to reproduce the experimental results.
-- `plotting/`: Scripts to generate the publication-quality figures.
-- `figures/`: Generated figures used in the paper.
 
 ## Getting Started
 
